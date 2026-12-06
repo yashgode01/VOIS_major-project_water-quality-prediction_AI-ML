@@ -1,6 +1,6 @@
-# Water Quality Prediction and Analysis
+<img width="1672" height="941" alt="Water Quality Prediction and Analysis" src="https://github.com/user-attachments/assets/e5bf9da5-e770-457d-8091-767cb9a22008" /># Water Quality Prediction and Analysis
 
-![Water Quality Prediction and Analysis](cover.png)
+<img width="1672" height="941" alt="Water Quality Prediction and Analysis" src="https://github.com/user-attachments/assets/c44d7447-5c67-4f11-b2bb-d4e32ca0d170" />
 
 ## Project Overview
 
